@@ -270,49 +270,70 @@ export default function App() {
       <main className="flex-1 w-full max-w-7xl mx-auto px-6 sm:px-12 pt-32 pb-24 relative z-10 flex flex-col gap-24 sm:gap-32">
         
         {/* HERO INTRO SECTION */}
-        <section className="min-h-[75vh] flex flex-col justify-center items-start pt-10">
-          <div className="inline-flex items-center gap-2.5 px-3.5 py-1.5 bg-[#adc6ff]/10 border border-[#adc6ff]/25 rounded-full mb-6">
-            <span className="relative flex h-2 w-2">
-              <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
-              <span className="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
-            </span>
-            <span className="text-[10px] font-mono font-bold text-primary uppercase tracking-widest">
-              Available For Dynamic Automation Opportunities
-            </span>
-          </div>
+        <section className="min-h-[75vh] flex flex-col justify-center pt-10">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center w-full">
+            {/* Left Column: Bio & Text Details */}
+            <div className="lg:col-span-8 flex flex-col items-start">
+              <div className="inline-flex items-center gap-2.5 px-3.5 py-1.5 bg-[#adc6ff]/10 border border-[#adc6ff]/25 rounded-full mb-6">
+                <span className="relative flex h-2 w-2">
+                  <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
+                  <span className="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
+                </span>
+                <span className="text-[10px] font-mono font-bold text-primary uppercase tracking-widest">
+                  Available For Dynamic Automation Opportunities
+                </span>
+              </div>
 
-          <h1 className="font-headline text-5xl sm:text-7xl font-extrabold tracking-tight text-glow text-white leading-none mb-6">
-            TONY KIPRONO <br />
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary via-[#9ab6ff] to-[#7f99ff]">
-              LANGAT
-            </span>
-          </h1>
+              <h1 className="font-headline text-5xl sm:text-7xl font-extrabold tracking-tight text-glow text-white leading-none mb-6">
+                TONY KIPRONO <br />
+                <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary via-[#9ab6ff] to-[#7f99ff]">
+                  LANGAT
+                </span>
+              </h1>
 
-          <p className="font-sans text-xl sm:text-2xl text-on-surface-variant/90 mb-4 max-w-3xl leading-relaxed">
-            Automation &amp; SaaS Engineer • AI Evaluation Specialist
-          </p>
+              <p className="font-sans text-xl sm:text-2xl text-on-surface-variant/90 mb-4 max-w-3xl leading-relaxed">
+                Automation &amp; SaaS Engineer • AI Evaluation Specialist
+              </p>
 
-          <p className="text-base sm:text-lg font-sans text-on-surface-variant/75 mb-10 max-w-2xl leading-relaxed">
-            Building stateless autonomous architectures, automating n8n node systems, evaluating LLM output quality alignment, and deploying scalable React applications.
-          </p>
+              <p className="text-base sm:text-lg font-sans text-on-surface-variant/75 mb-10 max-w-2xl leading-relaxed">
+                Building stateless autonomous architectures, automating n8n node systems, evaluating LLM output quality alignment, and deploying scalable React applications.
+              </p>
 
-          <div className="flex flex-wrap gap-4 mb-16">
-            <a
-              className="shimmer-btn overflow-hidden relative px-8 py-4 bg-primary text-on-primary rounded-xl font-headline font-bold text-sm uppercase tracking-wider transition-transform hover:scale-102 active:scale-98 shadow-xl shadow-primary/10"
-              href="#projects-container"
-            >
-              View Active Work
-            </a>
-            <a
-              className="px-8 py-4 bg-white/5 border border-white/10 text-white rounded-xl font-headline font-bold text-sm uppercase tracking-wider hover:bg-white/10 transition-colors backdrop-blur-md"
-              href="#contact-section"
-            >
-              Initiate Dynamic Project
-            </a>
+              <div className="flex flex-wrap gap-4 mb-2 lg:mb-0">
+                <a
+                  className="shimmer-btn overflow-hidden relative px-8 py-4 bg-primary text-on-primary rounded-xl font-headline font-bold text-sm uppercase tracking-wider transition-transform hover:scale-102 active:scale-98 shadow-xl shadow-primary/10"
+                  href="#projects-container"
+                >
+                  View Active Work
+                </a>
+                <a
+                  className="px-8 py-4 bg-white/5 border border-white/10 text-white rounded-xl font-headline font-bold text-sm uppercase tracking-wider hover:bg-white/10 transition-colors backdrop-blur-md"
+                  href="#contact-section"
+                >
+                  Initiate Dynamic Project
+                </a>
+              </div>
+            </div>
+
+            {/* Right Column: High-tech Portrait Display */}
+            <div className="lg:col-span-4 flex justify-center lg:justify-end">
+              <div className="relative w-64 h-64 sm:w-80 sm:h-80 rounded-2xl overflow-hidden glass-card p-2 border border-primary/20 glow-blue group">
+                <div className="absolute top-4 right-4 bg-primary/20 backdrop-blur-md border border-primary/40 px-2 py-1 rounded text-[10px] font-mono text-primary font-bold uppercase tracking-wider z-10">
+                  NBO // HQ
+                </div>
+                <img
+                  className="w-full h-full object-cover rounded-xl opacity-90 grayscale group-hover:grayscale-0 transition-all duration-500 scale-[1.01]"
+                  alt="Tony Kiprono Langat"
+                  referrerPolicy="no-referrer"
+                  src="https://media.licdn.com/dms/image/v2/D4D03AQEXxa2OZ36aOQ/profile-displayphoto-scale_400_400/B4DZviZ6JKHEAg-/0/1769030002056?e=1782950400&v=beta&t=FdSuCb7cIPyqhnIFJQ0O4NQfRFj2TEOwtthqiKiwQ2U"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-80 pointer-events-none"></div>
+              </div>
+            </div>
           </div>
 
           {/* Key Quantitative Metrics Panel */}
-          <div className="w-full grid grid-cols-2 md:grid-cols-4 gap-6 pt-10 border-t border-white/10">
+          <div className="w-full grid grid-cols-2 md:grid-cols-4 gap-6 pt-10 mt-12 border-t border-white/10">
             <div className="flex flex-col">
               <span className="text-3xl font-bold font-headline text-primary">3+ Years</span>
               <span className="text-[10px] font-mono text-on-surface-variant/50 uppercase tracking-wider mt-1">
@@ -897,14 +918,11 @@ export default function App() {
 
           {/* Social connections links */}
           <div className="flex flex-wrap gap-8 justify-center items-center">
-            <a href="https://www.linkedin.com" target="_blank" rel="noreferrer" className="text-[#c2c6d6] hover:text-primary transition-colors text-xs font-mono uppercase tracking-wider">
+            <a href="https://www.linkedin.com/in/tony-langat-4ab605355" target="_blank" rel="noreferrer" className="text-[#c2c6d6] hover:text-primary transition-colors text-xs font-mono uppercase tracking-wider">
               LINKEDIN
             </a>
-            <a href="https://github.com" target="_blank" rel="noreferrer" className="text-[#c2c6d6] hover:text-primary transition-colors text-xs font-mono uppercase tracking-wider">
+            <a href="https://github.com/grimr3896" target="_blank" rel="noreferrer" className="text-[#c2c6d6] hover:text-primary transition-colors text-xs font-mono uppercase tracking-wider">
               GITHUB
-            </a>
-            <a href="https://layers.to" target="_blank" rel="noreferrer" className="text-[#c2c6d6] hover:text-primary transition-colors text-xs font-mono uppercase tracking-wider">
-              LAYERS
             </a>
             <a href="mailto:tonylangat3896@gmail.com" className="text-[#c2c6d6] hover:text-primary transition-colors text-xs font-mono uppercase tracking-wider">
               EMAIL
