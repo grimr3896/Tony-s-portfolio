@@ -1,0 +1,6 @@
+{
+  "name": "Tony Kiprono Langat Portfolio",
+  "description": "High-performance portfolio for an Automation & AI Engineer featuring WebGL visual shaders, interactive tech-stack guides, simulated workflow structures, and an AI-powered project generator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
